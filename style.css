@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:sans-serif;
+    background: #667eea ;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.player-section {
+    flex: 1;
+    padding: 30px;
+    border-radius: 100%;
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-section, .computer-section {
+    background: yellow;
+    color: black;
+}
+
+.player-label {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+
+}
+
+.number-display {
+    font-size: 48px;
+}
+
+.vs-text {
+    font-size: 24px;
+    font-weight: bold;    
+    padding: 10px 15px;
+}
+
+.generate-btn {
+    background: #667eea;
+    color: black;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 25px;
+}
+
+.score-section {
+    margin: 20px 0;
+}
+
+.score-display {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    background: #f8f9fa;
+    padding: 12px 25px;
+    border-radius: 25px;
+    display: inline-block;
+}
+
+.score-label {
+    color: #666;
+    margin-right: 10px;
+}
+
+.result-section {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 15px;
+
+}
+
+.result-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+  
+}
+
+.user-win {
+    color: #4facfe;
+    font-weight: bold;
+}
+
+.computer-win {
+    color: #f5576c;
+    font-weight: bold;
+}
+
+.draw {
+    color: #666;
+    font-weight: bold;
+}
+
+.game-over {
+    font-size: 22px;
+    font-weight: bold;
+    color: #764ba2;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+        margin: 10px;
+    }
+   
